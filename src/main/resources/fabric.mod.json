@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "imesupport",
+	"version": "${version}",
+	"name": "IME Support",
+	"description": "Adds IME support without Fabric API.",
+	"authors": [
+		"mrp1geonn"
+	],
+	"license": "LGPL-3.0-only",
+	"icon": "assets/imesupport/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.mrp1geonn.imesupport.IMESupportClient"
+		],
+		"modmenu": [
+			"com.mrp1geonn.imesupport.compat.ModMenuCompat"
+		]
+	},
+	"mixins": [
+		"imesupport.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

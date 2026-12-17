@@ -1,0 +1,29 @@
+{
+	"required": true,
+	"package": "com.mrp1geonn.imesupport.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"KeyboardHandlerMixin",
+		"MouseHandlerMixin",
+		"GameRendererMixin",
+		"FontSetAccessor",
+		"FontManagerMixin",
+		"ScreenMixin",
+		"EditBoxMixin",
+		"MultiLineEditBoxMixin",
+		"MultilineTextFieldMixin",
+		"StringViewAccessor",
+		"AbstractSignEditScreenMixin",
+		"MinecraftMixin",
+		"OptionsMixin",
+		"KeyMappingMixin",
+		"ClientLanguageMixin",
+		"LanguageManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
